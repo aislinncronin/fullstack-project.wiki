@@ -1,4 +1,4 @@
-####  App
-### ## Nav Bar
-### ## Main Page
-### ### Footer
+### App
+###*  Nav Bar
+###*  Main Page
+###* Footer
