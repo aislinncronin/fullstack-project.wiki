@@ -7,3 +7,5 @@ Welcome to the fullstack-project wiki!
 [db scema](https://github.com/aislinncronin/fullstack-project/wiki/Database-Schema)
 
 [routes](https://github.com/aislinncronin/fullstack-project/wiki/routes)
+
+[sample state](https://github.com/aislinncronin/fullstack-project/wiki/Sample-State)
