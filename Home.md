@@ -9,3 +9,5 @@ Welcome to the fullstack-project wiki!
 [routes](https://github.com/aislinncronin/fullstack-project/wiki/routes)
 
 [sample state](https://github.com/aislinncronin/fullstack-project/wiki/Sample-State)
+
+[component hierarchy](https://github.com/aislinncronin/fullstack-project/wiki/Component-Hierarchy)
