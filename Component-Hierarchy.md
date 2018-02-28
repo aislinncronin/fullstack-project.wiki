@@ -1,6 +1,6 @@
 ### Root
 * App
- *  Nav Bar
- *  Main Page
- *  Footer
+ * *  Nav Bar
+ * *  Main Page
+ * *  Footer
 
