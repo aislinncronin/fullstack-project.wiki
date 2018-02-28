@@ -12,4 +12,4 @@ Welcome to the fullstack-project wiki!
 
 [component hierarchy](https://github.com/aislinncronin/fullstack-project/wiki/Component-Hierarchy)
 
-[weireframes](https://github.com/aislinncronin/fullstack-project/wiki/Wireframes)
+[wireframes](https://github.com/aislinncronin/fullstack-project/wiki/Wireframes)
