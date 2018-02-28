@@ -1,1 +1,5 @@
 Welcome to the fullstack-project wiki!
+
+#Proposal
+
+[mvp-list](https://github.com/aislinncronin/fullstack-project/wiki/MVP-list)
