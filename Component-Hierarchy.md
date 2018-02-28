@@ -10,17 +10,17 @@
    * SessionButtonContainer + SessionButtons
       * state: session
 
-* HomesIndexContainer + HomeIndex
-   * route: /homes
-   * state: homes
+* SpotsIndexContainer + SpotsIndex
+   * route: /spots
+   * state: spots
    * Components:
-      * HomeIndex
-         * homes[:id]
-* HomeShowContainer + HomeShow
-   * routes: /homes/homeid
+      * SpotIndex
+         * spots[:id]
+* SpotShowContainer + SpotShow
+   * routes: /spots/spotid
    * Components: 
-      * HomeShowItem
-         * state:home[:id], user[:id]
+      * SpotShowItem
+         * state:spot[:id], user[:id]
          
 * UserShowContainer + UserShow
    * route: users/:userid
@@ -28,7 +28,7 @@
          * UserShowItem
             * state: user[:id]
 
-* BookFormContainer
+* BookingFormContainer
    * route: booking/new
    * state: home[:id]
 
@@ -36,10 +36,14 @@
    * route: session/new OR users/new
    * state: errors.login
 
-* HomesSearchContainer + HomeSearch
+* SpotsSearchContainer + SpotSearch
    * Components:
-      * HomeSearchItem
+      * SpotSearchItem
       * state: from input
-   
+
+* ReviewsFormContainer + ReviewForm
+   * route: reviews/:spotid
+   * state: home[:id]
+
    
       
