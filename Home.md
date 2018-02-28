@@ -11,3 +11,5 @@ Welcome to the fullstack-project wiki!
 [sample state](https://github.com/aislinncronin/fullstack-project/wiki/Sample-State)
 
 [component hierarchy](https://github.com/aislinncronin/fullstack-project/wiki/Component-Hierarchy)
+
+[weireframes](https://github.com/aislinncronin/fullstack-project/wiki/Wireframes)
