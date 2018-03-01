@@ -3,45 +3,55 @@
     spots: {
       1: {
         id: 1,
-        title: "",
-        location: "",
-        price: 11,
-        host_id: 2,
-        description: "",
-        image_url: "",
-        num_guests: 1,
-        num_beds: 1,
-        num_baths: 1
       },
-    }
-    users: {
-      1: {
-        id: 11,
-        username: "",
-        img_url: ""
+      2: {
+        id: 2,
+        body: "bluebirds also like blue potatoes",
+        author_id: 25,
+        likes: 45,
+        current_user_likes: true
       },
+      3: {
+        id: 3,
+        body: "mayhaps I will sleep for the winter",
+        author_id: 25,
+        likes: 16,
+        current_user_likes: true
+      }
     },
-    bookings : {
-       1: {
-         id: 1,
-         spot_id: 1,
-         etc..    
-       }
-  }
+    users: {
+      11: {
+        id: 11,
+        username: "blue_macaw",
+        img_url: "http://maxpixel.freegreatpicture.com/static/photo/1x/Wildlife-Tropical-Pet-Colorful-Macaw-Parrot-Bird-410144.jpg"
+      }
+      23: {
+        id: 23,
+        username: "blue_parakeet",
+        img_url: "https://cdn.pixabay.com/photo/2013/11/03/14/56/bird-204842_960_720.jpg"
+      },
+      25: {
+        id: 25,
+        username: "blue_toucan",
+        img_url: "https://cdn.pixabay.com/photo/2015/10/01/16/43/toucan-967334_960_720.jpg"
+      }
+    }
+  },
   ui: {
-    modal: "",
     loading: true/false
   },
   errors: {
-    login: [""],
-    signup: [""],
-    bookingForm: [""]
+    login: ["Incorrect username/password combination"],
+    chirpForm: ["Chirp body cannot be blank"],
   },
   session: {
+    // NOTE: This user is not stored in the users slice as well
+    // If we do want to store it there, we only need an ID here
+    // For example: `currentUserId: 57`
     currentUser: {
-      id: 1,
-      username: "",
-      img_url: ""
+      id: 57,
+      username: "blue_hawk",
+      img_url: "https://cdn.pixabay.com/photo/2013/12/29/03/47/hawk-234999_960_720.jpg"
     }
   }
 }
