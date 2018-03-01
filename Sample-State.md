@@ -23,7 +23,6 @@
         img_url: ""
       },
     },
-
     bookings : {
        1: {
          id: 1,
@@ -32,18 +31,15 @@
        },
        etc...
   },
-
   ui: {
     modal: "",
     loading: true/false
   },
-
   errors: {
     login: [""],
     signup: [""],
     bookingForm: [""]
   },
-
   session: {
     currentUser: {
       id: 1,
