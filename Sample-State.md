@@ -30,7 +30,7 @@
          etc..    
        },
        etc...
-  },
+  }
   ui: {
     modal: "",
     loading: true/false
