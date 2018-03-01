@@ -13,8 +13,7 @@
         num_beds: 1,
         num_baths: 1
       },
-    },
-
+    }
     users: {
       1: {
         id: 11,
