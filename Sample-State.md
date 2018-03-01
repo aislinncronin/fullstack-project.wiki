@@ -13,7 +13,6 @@
         num_beds: 1,
         num_baths: 1
       },
-      etc...
     },
 
     users: {
