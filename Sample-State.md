@@ -27,8 +27,7 @@
          id: 1,
          spot_id: 1,
          etc..    
-       },
-       etc...
+       }
   }
   ui: {
     modal: "",
