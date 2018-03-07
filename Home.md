@@ -1,5 +1,7 @@
 Welcome to the fullstack-project wiki!
 
+[Link to Heroku app](https://fullstack-project.herokuapp.com/#/)
+
 #Proposal
 
 [mvp-list](https://github.com/aislinncronin/fullstack-project/wiki/MVP-list)
